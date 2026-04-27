@@ -5,6 +5,7 @@ All user credentials and banking data are persistently stored locally using JSON
 
 
 🚀 Features
+
 Authentication & Security - 
 User Registration & Login: Secure system requiring users to register and log in before accessing banking tools.
 Password Hashing: Utilizes SHA-256 encryption to securely hash and store user passwords.
